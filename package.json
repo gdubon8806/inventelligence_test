@@ -1,0 +1,15 @@
+{
+  "name": "inventelligence",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Asistente inteligente de inventario para pymes de Honduras",
+  "scripts": {
+    "dev": "node server/dev.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "firebase-admin": "^14.7.0"
+  }
+}

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Software de inventario para pymes | Inventelligence</title>
+  <meta name="description" content="Inventelligence: te dice qué comprar, cuánto y cuándo, y te explica por qué con inteligencia artificial. Para pymes de Honduras." />
+  <meta name="keywords" content="software de inventario para pymes, sistema de control de inventarios, gestión de existencias, inteligencia artificial para inventarios, Honduras" />
+  <meta name="theme-color" content="#0f3a5f" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_HN" />
+  <meta property="og:title" content="Inventelligence" />
+  <meta property="og:description" content="Controla mejor tu inventario, anticipa la demanda y toma decisiones inteligentes con ayuda de la inteligencia artificial." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f3a5f'/%3E%3Cpath d='M9 21l5-6 4 3 5-7' stroke='%2322c3a6' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+
+  <!-- Aviso si los estilos no cargan (por ejemplo, al abrir el HTML sin descomprimir el .zip) -->
+  <style>
+    #boot-warning { position: fixed; inset: 0; z-index: 9999; display: flex; align-items: center; justify-content: center; padding: 24px; background: #fff; font-family: system-ui, sans-serif; text-align: center; color: #1d2733; }
+    #boot-warning div { max-width: 520px; }
+    #boot-warning h1 { font-size: 22px; }
+  </style>
+
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/landing.css" />
+  <link rel="stylesheet" href="css/app.css" />
+  <link rel="stylesheet" href="css/admin.css" />
+  <link rel="stylesheet" href="css/ar.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+  <link rel="stylesheet" href="css/print.css" media="print" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Inventelligence",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "description": "Aplicación web que analiza ventas, existencias y tiempos de entrega para recomendar qué productos reponer, en qué cantidad y en qué momento, explicando cada recomendación con inteligencia artificial.",
+    "areaServed": "Honduras",
+    "audience": { "@type": "BusinessAudience", "audienceType": "Pequeñas y medianas empresas comercializadoras" },
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "HNL", "description": "Demostración gratuita" }
+  }
+  </script>
+</head>
+<body>
+  <div id="boot-warning">
+    <div>
+      <h1>Falta descomprimir el proyecto</h1>
+      <p>Parece que abriste <strong>index.html</strong> sin sus carpetas <code>css</code> y <code>js</code>.</p>
+      <p>Haz clic derecho sobre el archivo .zip → <strong>Extraer todo</strong>, y luego abre <strong>index.html</strong> desde la carpeta extraída.</p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="#/" class="brand" aria-label="Inicio">
+        <span class="brand__logo" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="34" height="34"><rect width="32" height="32" rx="9" fill="currentColor"/><path d="M9 21l5-6 4 3 5-7" stroke="#22c3a6" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="brand__name">Inventelligence<small>Asistente inteligente de inventario</small></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="#/" data-nav="inicio">Inicio</a>
+        <a href="#/?s=como-funciona" data-nav="como">Cómo funciona</a>
+        <a href="#/?s=soluciones" data-nav="soluciones">Soluciones</a>
+        <a href="#/blog" data-nav="blog">Blog</a>
+        <a href="#/demo" data-nav="demo">Demo</a>
+        <a href="#/ingresar" class="nav__login" id="navLogin" data-nav="ingresar">Ingresar</a>
+        <a href="#/contacto" class="btn btn--primary btn--sm nav__cta" id="navCta" data-nav="contacto">Solicitar demo gratis</a>
+        <div class="user-menu" id="userMenu" hidden>
+          <button class="user-menu__btn" id="userMenuBtn" aria-haspopup="true" aria-expanded="false"><span class="user-menu__avatar" id="userAvatar"></span><span id="userName"></span></button>
+          <div class="user-menu__panel" id="userMenuPanel" role="menu"></div>
+        </div>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="view" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#/" class="brand brand--footer">
+          <span class="brand__logo" aria-hidden="true"><svg viewBox="0 0 32 32" width="34" height="34"><rect width="32" height="32" rx="9" fill="currentColor"/><path d="M9 21l5-6 4 3 5-7" stroke="#22c3a6" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="brand__name">Inventelligence<small>Asistente inteligente de inventario</small></span>
+        </a>
+        <p>Qué comprar, cuánto y cuándo, explicado con inteligencia artificial. La decisión siempre es tuya.</p>
+      </div>
+      <div>
+        <h4>Producto</h4>
+        <ul>
+          <li><a href="#/?s=como-funciona">Cómo funciona</a></li>
+          <li><a href="#/?s=funcionalidades">Funcionalidades</a></li>
+          <li><a href="#/demo">Demostración</a></li>
+          <li><a href="#/?s=preguntas">Preguntas frecuentes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Soluciones</h4>
+        <ul id="footerSegments"></ul>
+      </div>
+      <div>
+        <h4>Recursos</h4>
+        <ul id="footerPosts"></ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul class="footer-contact">
+          <li><a id="footerWa" target="_blank" rel="noopener"></a></li>
+          <li><a id="footerMail"></a></li>
+          <li><span id="footerCity"></span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> Inventelligence · Proyecto académico de 774 Tecnologías Emergentes, CEUTEC San Pedro Sula · Grupo 4</p>
+      <a href="#/panel" class="footer-admin">Panel de marketing (equipo)</a>
+    </div>
+  </footer>
+
+  <a class="wa-float" id="waFloat" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"></a>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <div id="print-area"></div>
+
+  <!-- Librerías externas incluidas localmente (generar y leer códigos QR) -->
+  <script src="js/vendor/qrcode.js"></script>
+  <script src="js/vendor/jsQR.js"></script>
+  <!-- Configuración y núcleo -->
+  <script src="js/config.js"></script>
+  <script src="js/core/utils.js"></script>
+  <script src="js/core/store.js"></script>
+  <script src="js/core/analytics.js"></script>
+  <script src="js/core/seo.js"></script>
+  <script src="js/core/auth.js"></script>
+  <script src="js/core/router.js"></script>
+  <!-- Datos -->
+  <script src="js/data/content.js"></script>
+  <script src="js/data/sample-data.js"></script>
+  <!-- Motor del asistente -->
+  <script src="js/inventory/csv.js"></script>
+  <script src="js/inventory/forecast.js"></script>
+  <script src="js/inventory/explain.js"></script>
+  <script src="js/inventory/ai.js"></script>
+  <script src="js/inventory/ar.js"></script>
+  <!-- Componentes -->
+  <script src="js/components/icons.js"></script>
+  <script src="js/components/charts.js"></script>
+  <script src="js/components/leadForm.js"></script>
+  <script src="js/components/layout.js"></script>
+  <!-- Páginas -->
+  <script src="js/pages/home.js"></script>
+  <script src="js/pages/segment.js"></script>
+  <script src="js/pages/blog.js"></script>
+  <script src="js/pages/demo.js"></script>
+  <script src="js/pages/admin.js"></script>
+  <script src="js/pages/auth.js"></script>
+  <script src="js/pages/history.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
