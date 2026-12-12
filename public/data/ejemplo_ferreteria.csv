@@ -1,0 +1,13 @@
+sku,producto,categoria,stock_actual,lead_time_dias,costo_unitario,sem1,sem2,sem3,sem4,sem5,sem6,sem7,sem8
+SKU-001,Cemento gris 42.5 kg,Construcción,60,3,210,70,75,68,80,85,82,90,95
+SKU-014,Tornillo drywall 1in (caja 100),Tornillería,40,5,95,120,125,128,130,135,132,138,140
+SKU-022,Varilla corrugada 3/8,Construcción,150,7,128,40,38,45,42,44,41,46,43
+SKU-031,Pintura látex blanca (galón),Pinturas,18,10,420,12,14,15,13,16,18,17,19
+SKU-045,Llave de paso 1/2,Fontanería,220,7,145,6,5,7,4,6,5,4,5
+SKU-052,Cinta aislante negra,Electricidad,90,4,28,30,28,35,32,30,33,31,34
+SKU-060,Tubo PVC 1/2 (6 m),Fontanería,45,6,88,25,27,30,28,32,35,33,36
+SKU-073,Silicón transparente,Pinturas,75,5,110,3,2,4,2,1,2,1,1
+SKU-080,Brocha 3in,Pinturas,25,8,65,10,9,11,12,10,11,13,12
+SKU-088,Clavo 2 1/2in (libra),Tornillería,300,4,22,85,90,88,92,95,90,94,96
+SKU-095,Lija #100 (pliego),Pinturas,12,6,15,15,14,16,18,17,19,20,22
+SKU-102,Candado 40 mm,Seguridad,64,12,185,2,3,2,1,2,2,3,2

@@ -1,0 +1,13 @@
+sku,producto,categoria,stock_actual,lead_time_dias,costo_unitario,sem1,sem2,sem3,sem4,sem5,sem6,sem7,sem8
+DIS-101,Arroz 25 lb (saco),Granos,180,10,520,95,100,98,105,110,108,115,120
+DIS-108,Frijol rojo 25 lb (saco),Granos,90,12,610,60,62,58,65,63,66,64,68
+DIS-115,Aceite vegetal 1 L (caja 12),Aceites,300,7,640,70,72,75,71,74,73,76,75
+DIS-122,Azúcar 5 lb (fardo 10),Endulzantes,140,8,410,50,52,55,53,56,58,57,60
+DIS-129,Harina de trigo 50 lb (saco),Harinas,45,14,780,18,20,19,21,22,20,23,24
+DIS-136,Pasta larga 200 g (caja 24),Pastas,420,6,350,25,22,24,20,18,17,16,15
+DIS-143,Sardina en lata (caja 48),Enlatados,260,15,890,8,7,9,6,8,7,6,7
+DIS-150,Café molido 400 g (caja 20),Bebidas,75,9,1150,28,30,29,31,33,32,34,35
+DIS-157,Leche en polvo 360 g (caja 24),Lácteos,38,10,1380,22,24,23,26,25,27,28,30
+DIS-164,Detergente 1 kg (fardo 12),Limpieza,210,7,520,40,42,41,43,40,44,42,45
+DIS-171,Papel higiénico 4 rollos (fardo 12),Limpieza,25,6,460,35,36,38,37,40,39,41,42
+DIS-178,Jabón de baño 3 pack (caja 24),Higiene,160,8,580,12,11,13,12,10,11,12,11

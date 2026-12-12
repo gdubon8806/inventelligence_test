@@ -1,0 +1,13 @@
+sku,producto,categoria,stock_actual,lead_time_dias,costo_unitario,sem1,sem2,sem3,sem4,sem5,sem6,sem7,sem8
+MIN-201,Agua purificada 600 ml (paquete 24),Bebidas,30,2,120,60,62,65,63,68,70,72,75
+MIN-205,Refresco 3 L,Bebidas,24,2,58,80,85,82,88,90,92,95,98
+MIN-209,Pan de molde,Panadería,12,1,45,45,48,46,50,52,49,53,55
+MIN-213,Huevos (cartón 30),Lácteos y huevos,18,2,105,25,26,24,27,28,27,29,30
+MIN-217,Leche entera 1 L,Lácteos y huevos,8,2,32,40,42,41,44,45,43,46,48
+MIN-221,Churros variados (bolsa grande),Snacks,90,5,25,30,28,32,29,31,30,33,32
+MIN-225,Galletas de vainilla (paquete),Snacks,150,5,18,12,10,11,9,10,8,9,8
+MIN-229,Café instantáneo 100 g,Abarrotes,40,4,85,8,9,8,10,9,8,9,10
+MIN-233,Jabón lavaplatos 900 g,Limpieza,45,4,48,6,5,6,5,4,5,4,4
+MIN-237,Hielo bolsa 5 lb,Bebidas,20,1,20,35,38,40,42,45,48,50,55
+MIN-241,Tortillas (paquete 10),Panadería,60,1,22,40,42,41,43,42,44,45,44
+MIN-245,Baterías AA (par),Varios,60,7,40,3,2,3,2,2,3,2,2

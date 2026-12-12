@@ -1,0 +1,13 @@
+sku,producto,categoria,stock_actual,lead_time_dias,costo_unitario,sem1,sem2,sem3,sem4,sem5,sem6,sem7,sem8
+MED-001,Acetaminofén 500 mg (caja 100),Analgésicos,35,4,180,48,50,52,55,58,62,66,70
+MED-007,Ibuprofeno 400 mg (caja 50),Analgésicos,60,4,150,30,28,32,31,29,33,30,32
+MED-012,Loratadina 10 mg (caja 10),Antialérgicos,22,5,95,14,15,13,16,18,17,19,21
+MED-018,Amoxicilina 500 mg (caja 21),Antibióticos,8,6,210,9,10,8,11,10,12,11,13
+MED-025,Suero oral sabor coco,Hidratación,140,3,32,25,22,20,18,16,15,13,12
+MED-031,Vitamina C 1 g efervescente,Vitaminas,95,7,120,6,5,6,4,5,4,5,4
+MED-036,Omeprazol 20 mg (caja 14),Gastrointestinal,40,5,110,20,21,19,22,20,21,23,22
+MED-042,Alcohol gel 250 ml,Higiene,30,3,55,35,33,36,38,34,37,40,42
+MED-048,Jarabe para la tos 120 ml,Respiratorios,12,5,135,10,12,14,16,19,22,25,28
+MED-053,Curitas (caja 100),Primeros auxilios,48,8,85,4,5,4,3,5,4,4,3
+MED-060,Termómetro digital,Equipos,15,10,160,2,3,2,2,3,2,3,2
+MED-066,Mascarilla desechable (caja 50),Higiene,70,4,90,15,14,16,15,17,16,15,18
