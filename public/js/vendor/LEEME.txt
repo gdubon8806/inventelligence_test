@@ -1,0 +1,2 @@
+qrcode.js: QR Code Generator for JavaScript (c) Kazuhiko Arase, licencia MIT.
+jsQR.js: jsQR v1.4.0 (c) Cosmo Wolfe, licencia Apache-2.0 (ver LICENSE-jsQR.txt).
