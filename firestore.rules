@@ -1,0 +1,10 @@
+rules_version = '2';
+// Inventelligence: solo el servidor (con la cuenta de servicio) lee y escribe.
+// Ningún navegador puede acceder directamente a la base de datos.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
